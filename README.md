@@ -1,4 +1,4 @@
-# 🧪 GenAI Test Case Generator
+#  GenAI Test Case Generator
 ### RAG + LLM based automatic test case generation from natural language requirements
 **UE23CS342BA4 — Generative AI and Its Applications**
 
@@ -146,7 +146,7 @@ Enable **"Show debug info"** in the sidebar to see:
 
 ---
 
-## GenAI Concepts Used (for your report)
+## Architecture & Tech Stack 
 
 | Concept | Where it's used |
 |---------|----------------|
@@ -156,6 +156,4 @@ Enable **"Show debug info"** in the sidebar to see:
 | Embeddings | `sentence-transformers` encodes text into vectors |
 | Vector Database | ChromaDB stores and searches embeddings |
 
----
 
-*Project for UE23CS342BA4 — Generative AI and Its Applications, PES University*
